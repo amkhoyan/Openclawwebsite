@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover what's trending worldwide. Breaking news, viral stories, and hot topics curated hourly.">
+    <meta name="keywords" content="trending, news, viral, google trends, hot topics">
+    <meta property="og:title" content="TrendHub - What's Trending Now">
+    <meta property="og:description" content="Discover what's trending worldwide. Updated hourly with the latest viral content.">
+    <meta property="og:type" content="website">
+    <title>TrendHub - What's Trending Now</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔥</text></svg>">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "TrendHub",
+      "url": "https://trendhub.example.com",
+      "description": "Discover what's trending worldwide. Updated hourly.",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://trendhub.example.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">🔥 TrendHub</a>
+            <div class="nav-links">
+                <a href="pages/tech.html">Tech</a>
+                <a href="pages/finance.html">Finance</a>
+                <a href="pages/sports.html">Sports</a>
+                <a href="pages/entertainment.html">Entertainment</a>
+                <a href="pages/science.html">Science</a>
+                <a href="pages/health.html">Health</a>
+            </div>
+            <button class="mobile-menu" onclick="toggleMenu()">☰</button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>🔥 Trending Now</h1>
+            <p class="subtitle">Discover what's viral worldwide • Updated <span id="lastUpdate">hourly</span></p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- AdSense Top Banner -->
+        <div class="ad-banner">
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-6598673358295699"
+                 data-ad-slot="XXXXXXXXXX"
+                 data-ad-format="horizontal"
+                 data-full-width-responsive="true"></ins>
+        </div>
+
+        <section class="trending-grid" id="trendingContent">
+            <!-- Dynamic content loads here -->
+        </section>
+
+        <!-- AdSense Sidebar -->
+        <aside class="sidebar-ad">
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-6598673358295699"
+                 data-ad-slot="XXXXXXXXXX"
+                 data-ad-format="vertical"
+                 data-full-width-responsive="true"></ins>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 TrendHub | <a href="privacy.html">Privacy</a> | <a href="terms.html">Terms</a></p>
+            <p class="powered">Powered by Google Trends</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+</body>
+</html>
